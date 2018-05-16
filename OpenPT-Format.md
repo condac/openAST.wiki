@@ -5,7 +5,7 @@ The OpenPT format can be used in any kind of communication method IR, Radio etc.
 
 ## Unpacked data format
 
-**Header:** A 1 byte header with the bits 10101000 for id number and 10101001 for future extensions such as status messages...
+**Header:** A 1 byte header with the bits 10101000 for id number and 10101001..111 for future extensions such as status messages...
 
 **Number:** 4 byte representing a 32bit unsigned integer of the transponder id number.
 
@@ -16,6 +16,7 @@ The OpenPT format can be used in any kind of communication method IR, Radio etc.
 ## Packed data format for 5mhz radio transmission
 The format converts every bit to 2 bits. With 11 or 00 representing a 0, and 10 or 01 representing a 1. Choosing 10 or 01 is related to the previous value of the unconverted bit. 
 The data is then sent with phase shifts every 4 cycles representing a 1 and no phase shift for 0
+Each packet is sent with 
 
 The data to be sent is preceding with at least 1 byte of 0x00. This is for radio turn on and having a bit of radio signal without data in the beginning.
 
