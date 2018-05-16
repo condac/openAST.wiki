@@ -23,3 +23,7 @@ Example signal of id 2345678:
 ```
 00000000000101110111011000000100101110010011110111011001001010111000010110000000000000000000010110010011100
 | spin-up || header       || id                                                           ||checksum      |       
+```
+
+And output in hex format to enter in openAST or hourglass transponder is: 
+ { 0xBB, 0xB0, 0x25, 0xC9, 0xEE, 0xC9, 0x5C, 0x2C, 0x00, 0x00, 0x2C, 0x9C }
